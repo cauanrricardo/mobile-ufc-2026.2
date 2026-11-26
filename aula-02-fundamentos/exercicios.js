@@ -72,7 +72,35 @@
 // num1, num2 e operacao ("+", "-", "*", "/"). Inclua um default.
 
 {
-  // Escreva seu código aqui.
+  {
+    const num1 = 10;
+    const num2 = 2;
+    const operacao = "+";
+    switch (operacao) {
+      case "+":
+        console.log(`Resultado: ${num1 + num2}`);
+        break;
+
+      case "-":
+        console.log(`Resultado: ${num1 - num2}`);
+        break;
+
+      case "*":
+        console.log(`Resultado: ${num1 * num2}`);
+        break;
+
+      case "/":
+        if (num2 === 0) {
+          console.log("Não é possível dividir por zero.");
+        } else {
+          console.log(`Resultado: ${num1 / num2}`);
+        }
+        break;
+
+      default:
+        console.log("Operação inválida.");
+    }
+  }
 }
 
 // ---------------------------------------------------------------
